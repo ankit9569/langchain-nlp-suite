@@ -1,0 +1,6 @@
+venv/
+.venv/
+
+# SQLite database files
+*.db
+*.sqlite3
